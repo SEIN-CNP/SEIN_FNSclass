@@ -1,0 +1,67 @@
+SubjectID,Group,Status,SelectedRecording,SelectedEventIndex,OriginalEventDurationSeconds,SamplingRateHz,Raw22SecondSamples,DiscardedFirst2SecondSamples,Analysed20SecondSamples,AnalysedDurationSeconds,ErrorMessage
+sub-Vr03,FND,SUCCESS,sub-Vr03_task-HvIpsEyesClosed_run-20231102092119_eeg,1,422.94140625,256,5632,512,5120,20,
+sub-Vr08,FND,SUCCESS,sub-Vr08_task-HvEyesClosed_run-20231207091848_eeg,1,67.19921875,256,5632,512,5120,20,
+sub-Vr10,FND,SUCCESS,sub-Vr10_task-HvIpsEyesClosed_run-20231214091555_eeg,2,22.40625,256,5632,512,5120,20,
+sub-Vr12,FND,EXCLUDED_NO_CONTINUOUS_22S_EC,,NaN,0,NaN,NaN,NaN,NaN,NaN,Longest detected continuous eyes-closed event was 0.000000 s.
+sub-Vr16,FND,SUCCESS,sub-Vr16_task-HvIpsEyesClosed_run-20240208090458_eeg,1,47.62890625,256,5632,512,5120,20,
+sub-Vr18,FND,EXCLUDED_MISSING_SCANS_TSV,,NaN,NaN,NaN,NaN,NaN,NaN,NaN,No subject scans TSV was found.
+sub-Vr20,FND,SUCCESS,sub-Vr20_task-HvIpsEyesClosed_run-20240321100445_eeg,1,24.48828125,256,5632,512,5120,20,
+sub-Vr21,FND,SUCCESS,sub-Vr21_task-HvIpsEyesClosed_run-20240328093335_eeg,1,353.06640625,256,5632,512,5120,20,
+sub-Vr22,FND,SUCCESS,sub-Vr22_task-HvIpsEyesClosed_run-20240404090729_eeg,4,33.37890625,256,5632,512,5120,20,
+sub-Vr24,FND,SUCCESS,sub-Vr24_task-HvEyesClosed_run-20240418091919_eeg,2,274.0234375,256,5632,512,5120,20,
+sub-Vr27,FND,SUCCESS,sub-Vr27_task-HvIpsAwakeEyesClosed_run-20240523091216_eeg,2,64.91015625,256,5632,512,5120,20,
+sub-Vr28,FND,EXCLUDED_MISSING_SCANS_TSV,,NaN,NaN,NaN,NaN,NaN,NaN,NaN,No subject scans TSV was found.
+sub-Vr30,FND,SUCCESS,sub-Vr30_task-HvIpsEyesClosed_run-20240704092453_eeg,1,512.31640625,256,5632,512,5120,20,
+sub-Vr31,FND,EXCLUDED_MISSING_SCANS_TSV,,NaN,NaN,NaN,NaN,NaN,NaN,NaN,No subject scans TSV was found.
+sub-Vr32,FND,SUCCESS,sub-Vr32_task-HvEyesClosed_run-20240829090804_eeg,1,41.31640625,256,5632,512,5120,20,
+sub-Vr33,FND,SUCCESS,sub-Vr33_task-SleepHvEyesClosed_run-20240905091024_eeg,1,539.1171875,256,5632,512,5120,20,
+sub-Vr34,FND,SUCCESS,sub-Vr34_task-HvIpsEyesClosed_run-20241003091707_eeg,2,337.81640625,256,5632,512,5120,20,
+sub-Vr35,FND,SUCCESS,sub-Vr35_task-IpsEyesClosed_run-20241010091741_eeg,1,50.703125,256,5632,512,5120,20,
+sub-Vr36,FND,EXCLUDED_NO_CONTINUOUS_22S_EC,,NaN,20.0234375,NaN,NaN,NaN,NaN,NaN,Longest detected continuous eyes-closed event was 20.023438 s.
+sub-Vr37,FND,SUCCESS,sub-Vr37_task-HvIpsEyesClosed_run-20241114090656_eeg,1,27.37890625,256,5632,512,5120,20,
+sub-Vr39,FND,SUCCESS,sub-Vr39_task-HvIpsEyesClosed_run-20241205091557_eeg,1,46.87890625,256,5632,512,5120,20,
+sub-Vr40,FND,SUCCESS,sub-Vr40_task-HvIpsEyesClosed_run-20230509133856_eeg,1,116.62890625,256,5632,512,5120,20,
+sub-Vr41,FND,SUCCESS,sub-Vr41_task-HvIpsEyesClosed_run-20250116090458_eeg,1,62.91015625,256,5632,512,5120,20,
+sub-Vr47,FND,SUCCESS,sub-Vr47_task-HvIpsEyesClosed_run-20250320101356_eeg,1,758.97265625,256,5632,512,5120,20,
+sub-Vr48,FND,SUCCESS,sub-Vr48_task-HvIpsEyesClosed_run-20250327090554_eeg,1,88.62890625,256,5632,512,5120,20,
+sub-Vr50,FND,SUCCESS,sub-Vr50_task-HvIpsEyesClosed_run-20250424085811_eeg,1,28.4921875,256,5632,512,5120,20,
+sub-Vr51,FND,SUCCESS,sub-Vr51_task-HvIpsEyesClosed_run-20250508101056_eeg,1,46.91015625,256,5632,512,5120,20,
+sub-Vr52,FND,EXCLUDED_NO_CONTINUOUS_22S_EC,,NaN,5.72265625,NaN,NaN,NaN,NaN,NaN,Longest detected continuous eyes-closed event was 5.722656 s.
+sub-Vr55,FND,SUCCESS,sub-Vr55_task-HvIpsEyesClosed_run-20250703092156_eeg,1,47.56640625,256,5632,512,5120,20,
+sub-Vr57,FND,SUCCESS,sub-Vr57_task-HvIpsEyesClosed_run-20250904091330_eeg,1,25.1015625,256,5632,512,5120,20,
+sub-Vr58,FND,SUCCESS,sub-Vr58_task-HvEyesClosed_run-20250911092149_eeg,2,46.50390625,256,5632,512,5120,20,
+sub-Vr_C01,Syncope,SUCCESS,sub-Vr_C01_task-HvIpsEyesClosed_run-20260122151442_eeg,1,35.25390625,256,5632,512,5120,20,
+sub-Vr_C05,Syncope,SUCCESS,sub-Vr_C05_task-EyesClosed_run-20250109093808_eeg,1,27.37890625,256,5632,512,5120,20,
+sub-Vr_C06,Syncope,SUCCESS,sub-Vr_C06_task-HvIpsEyesClosed_run-20250123095725_eeg,1,35.25390625,256,5632,512,5120,20,
+sub-Vr_C07,Syncope,SUCCESS,sub-Vr_C07_task-HvIpsEyesClosed_run-20240611134425_eeg,1,77.81640625,256,5632,512,5120,20,
+sub-Vr_C09,Syncope,EXCLUDED_NO_CONTINUOUS_22S_EC,,NaN,21.71484375,NaN,NaN,NaN,NaN,NaN,Longest detected continuous eyes-closed event was 21.714844 s.
+sub-Vr_C10,Syncope,EXCLUDED_NO_CONTINUOUS_22S_EC,,NaN,16.44140625,NaN,NaN,NaN,NaN,NaN,Longest detected continuous eyes-closed event was 16.441406 s.
+sub-Vr_C12,Syncope,SUCCESS,sub-Vr_C12_task-EyesClosed_run-20240606133803_eeg,1,25.140625,256,5632,512,5120,20,
+sub-Vr_C14,Syncope,SUCCESS,sub-Vr_C14_task-HvIpsEyesClosed_run-20241107121741_eeg,1,28.69140625,256,5632,512,5120,20,
+sub-Vr_C15,Syncope,EXCLUDED_NO_CONTINUOUS_22S_EC,,NaN,18.84765625,NaN,NaN,NaN,NaN,NaN,Longest detected continuous eyes-closed event was 18.847656 s.
+sub-Vr_C16,Syncope,SUCCESS,sub-Vr_C16_task-HvIpsEyesClosed_run-20241121151510_eeg,15,300.59765625,256,5632,512,5120,20,
+sub-Vr_C17,Syncope,SUCCESS,sub-Vr_C17_task-AwakeEyesClosed_run-20231221094249_eeg,2,25.62890625,256,5632,512,5120,20,
+sub-Vr_C18,Syncope,EXCLUDED_NO_CONTINUOUS_22S_EC,,NaN,18.00390625,NaN,NaN,NaN,NaN,NaN,Longest detected continuous eyes-closed event was 18.003906 s.
+sub-Vr_C19,Syncope,EXCLUDED_NO_CONTINUOUS_22S_EC,,NaN,11.77734375,NaN,NaN,NaN,NaN,NaN,Longest detected continuous eyes-closed event was 11.777344 s.
+sub-Vr_C20,Syncope,SUCCESS,sub-Vr_C20_task-EyesClosed_run-20230313091039_eeg,1,38.41796875,256,5632,512,5120,20,
+sub-Vr_C21,Syncope,SUCCESS,sub-Vr_C21_task-HvIpsEyesClosed_run-20230406141421_eeg,1,32.16015625,256,5632,512,5120,20,
+sub-Vr_C23,Syncope,SUCCESS,sub-Vr_C23_task-HvEyesClosed_run-20230918085710_eeg,1,30.75390625,256,5632,512,5120,20,
+sub-Vr_C24,Syncope,EXCLUDED_NO_CONTINUOUS_22S_EC,,NaN,18.00390625,NaN,NaN,NaN,NaN,NaN,Longest detected continuous eyes-closed event was 18.003906 s.
+sub-Vr_TE02,Epilepsy,SUCCESS,sub-Vr_TE02_task-HvIpsEyesClosed_run-20240506140354_eeg,1,22.22265625,256,5632,512,5120,20,
+sub-Vr_TE03,Epilepsy,SUCCESS,sub-Vr_TE03_task-HvIpsEyesClosed_run-20231114142256_eeg,1,71.61328125,256,5632,512,5120,20,
+sub-Vr_TE04,Epilepsy,SUCCESS,sub-Vr_TE04_task-HvIpsEyesClosed_run-20231214090528_eeg,1,29.44140625,256,5632,512,5120,20,
+sub-Vr_TE05,Epilepsy,SUCCESS,sub-Vr_TE05_task-HvIpsEyesClosed_run-20240117090834_eeg,1,44.25390625,256,5632,512,5120,20,
+sub-Vr_TE06,Epilepsy,SUCCESS,sub-Vr_TE06_task-HvIpsEyesClosed_run-20250707140326_eeg,1,30.75390625,256,5632,512,5120,20,
+sub-Vr_TE09,Epilepsy,SUCCESS,sub-Vr_TE09_task-HvIpsEyesClosed_run-20251029104621_eeg,1,37.78515625,256,5632,512,5120,20,
+sub-Vr_TE10,Epilepsy,SUCCESS,sub-Vr_TE10_task-HvIpsEyesClosed_run-20230814105112_eeg,1,41.16015625,256,5632,512,5120,20,
+sub-Vr_TE11,Epilepsy,SUCCESS,sub-Vr_TE11_task-HvIpsEyesClosed_run-20230302092734_eeg,1,66.37890625,256,5632,512,5120,20,
+sub-Vr_TE12,Epilepsy,SUCCESS,sub-Vr_TE12_task-HvIpsEyesClosed_run-20230411102908_eeg,1,31.00390625,256,5632,512,5120,20,
+sub-Vr_TE13,Epilepsy,SUCCESS,sub-Vr_TE13_task-HvIpsEyesClosed_run-20230606132152_eeg,1,92.78515625,256,5632,512,5120,20,
+sub-Vr_TE14,Epilepsy,SUCCESS,sub-Vr_TE14_task-HvIpsEyesClosed_run-20240125103602_eeg,1,61.11328125,256,5632,512,5120,20,
+sub-Vr_TE15,Epilepsy,SUCCESS,sub-Vr_TE15_task-HvIpsEyesClosed_run-20240417102242_eeg,1,91.12109375,256,5632,512,5120,20,
+sub-Vr_TE16,Epilepsy,SUCCESS,sub-Vr_TE16_task-HvIpsEyesClosed_run-20240522104311_eeg,1,30.37890625,256,5632,512,5120,20,
+sub-Vr_TE17,Epilepsy,SUCCESS,sub-Vr_TE17_task-HvIpsEyesClosed_run-20250319111815_eeg,1,94.22265625,256,5632,512,5120,20,
+sub-Vr_TE18,Epilepsy,SUCCESS,sub-Vr_TE18_task-HvIpsEyesClosed_run-20250130090704_eeg,1,79.97265625,256,5632,512,5120,20,
+sub-Vr_TE19,Epilepsy,SUCCESS,sub-Vr_TE19_task-HvIpsEyesClosed_run-20240304141134_eeg,1,47.47265625,256,5632,512,5120,20,
+sub-Vr_TE20,Epilepsy,SUCCESS,sub-Vr_TE20_task-HvIpsEyesClosed_run-20190410095526_eeg,1,23.03515625,256,5632,512,5120,20,
+sub-Vr_TE21,Epilepsy,SUCCESS,sub-Vr_TE21_task-HvIpsEyesClosed_run-20210930105148_eeg,2,29.25390625,256,5632,512,5120,20,
