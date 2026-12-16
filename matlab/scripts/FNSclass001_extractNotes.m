@@ -34,7 +34,7 @@ end
 
 codelist = readtable(fullfile(myDataPath.proj_dirinputKey,'codelist_naam_class.xlsx'),"Sheet","complete","VariableNamingRule","preserve");
 
-for nSubj = 11:size(codelist,1) 
+for nSubj = 1:size(codelist,1) 
     if ~isempty(codelist.code{nSubj}) && codelist.FNSClass(nSubj) == 1 % if the subject is included in this study
 
         idxPat = find(strcmpi([dbContent(:).subj_surname],codelist.surname{nSubj}) & strcmpi([dbContent(:).subj_name],codelist.name{nSubj}));
